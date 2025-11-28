@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Products -->
+  
+  <url>
+    <loc>https://raytron.group/en/products/aluminum/aluminum-strip-en</loc>
+    <lastmod>2025-11-28T01:39:37.777Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://raytron.group/en/products/cca/cca-wire-10-en</loc>
+    <lastmod>2025-11-28T01:39:37.777Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <!-- Applications -->
+  
+  
+  <!-- Blog Posts -->
+  
+  <url>
+    <loc>https://raytron.group/en/blog/en/copper-clad-aluminum-guide</loc>
+    <lastmod>2024-01-15T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://raytron.group/en/blog/en/global-copper-market-trends-2024</loc>
+    <lastmod>2024-01-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <!-- Static Pages -->
+  <url>
+    <loc>https://raytron.group/en/</loc>
+    <lastmod>2025-11-28T01:39:37.777Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://raytron.group/en/about</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://raytron.group/en/contact</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://raytron.group/en/faq</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://raytron.group/en/resources</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>
